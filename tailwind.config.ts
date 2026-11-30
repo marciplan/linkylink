@@ -33,8 +33,12 @@ const config: Config = {
         "tint-strong": token("tint-strong"),
       },
       fontSize: {
-        display: ["clamp(1.875rem, 1.35rem + 2.4vw, 2.75rem)", { lineHeight: "1.05", letterSpacing: "-0.03em", fontWeight: "700" }],
-        title: ["1.375rem", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "650" }],
+        display: ["clamp(1.875rem, 1.35rem + 2.4vw, 2.75rem)", { lineHeight: "1.05", letterSpacing: "-0.015em", fontWeight: "700" }],
+        title: ["1.375rem", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "650" }],
+      },
+      // Allo's display cut is already tight; Inter-era tracking crowded it.
+      letterSpacing: {
+        tight: "-0.0125em",
       },
       borderRadius: {
         "4xl": "1.75rem",

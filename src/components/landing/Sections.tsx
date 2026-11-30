@@ -14,7 +14,7 @@ import { FAQ } from "@/lib/site-knowledge"
 // Homepage sections below the hero and the card grid:
 // let your AI help, moments, free, questions.
 
-const h2 = "text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold leading-[1.08] tracking-[-0.03em] text-balance"
+const h2 = "text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold leading-[1.08] tracking-[-0.015em] text-balance"
 const lead = "mt-3 max-w-lg text-[17px] leading-relaxed text-ink-2 text-pretty"
 const section = "mx-auto max-w-6xl px-5 pb-20 md:px-8 lg:pb-28"
 

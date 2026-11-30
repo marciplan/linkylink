@@ -61,7 +61,7 @@ const YEAR = [
 export function FeatureGrid() {
   return (
     <section className="mx-auto max-w-6xl px-5 pb-20 md:px-8 lg:pb-28">
-      <h2 className="mx-auto max-w-[16ch] text-center text-[clamp(2rem,1.3rem+2.6vw,3.5rem)] font-bold leading-[1.05] tracking-[-0.04em] text-balance">
+      <h2 className="mx-auto max-w-[16ch] text-center text-[clamp(2rem,1.3rem+2.6vw,3.5rem)] font-bold leading-[1.05] tracking-[-0.02em] text-balance">
         One page for everything you share.
       </h2>
       <ul className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">

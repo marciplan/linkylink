@@ -30,7 +30,7 @@ export function StartBundel({ moods, fallback }: { moods: Mood[]; fallback: Mood
     <div className="tone-hero grain relative overflow-hidden rounded-[40px] px-6 py-14 text-white shadow-float transition-[background] duration-500 md:px-14 md:py-16" {...toneProps(mood.tone)}>
       <div className="grid grid-cols-[minmax(0,1fr)] items-center gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
         <div>
-          <h2 className="text-[clamp(2rem,1.2rem+3vw,3.25rem)] font-bold leading-[1.05] tracking-[-0.035em] text-balance">Make your first Bundel</h2>
+          <h2 className="text-[clamp(2rem,1.2rem+3vw,3.25rem)] font-bold leading-[1.05] tracking-[-0.0175em] text-balance">Make your first Bundel</h2>
           <p className="mt-3 max-w-md text-[17px] text-white/80 text-pretty">Give it a name and watch it take shape. Add links once you&apos;re in.</p>
 
           <form

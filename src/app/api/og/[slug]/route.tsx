@@ -82,7 +82,7 @@ async function fallbackImage() {
           <div style={{ display: 'flex', marginBottom: 28 }}>
             <MarkImage height={150} base={mark.base} top={mark.top} />
           </div>
-          <div style={{ fontSize: 76, fontWeight: 800, letterSpacing: '-0.03em' }}>Bundel</div>
+          <div style={{ fontSize: 76, fontWeight: 800, letterSpacing: '-0.015em' }}>Bundel</div>
           <div style={{ fontSize: 34, opacity: 0.9, marginTop: 8 }}>All your links, one place</div>
         </div>
       </div>
@@ -163,7 +163,7 @@ export async function GET(
             <div style={{ position: 'absolute', inset: 0, backgroundImage: 'linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,0.38) 100%)', display: 'flex' }} />
             <div style={{ display: 'flex', flexDirection: 'column', width: 600, color: 'white', position: 'relative', justifyContent: 'center' }}>
               <div style={{ display: 'flex', fontSize: 26, fontWeight: 600, letterSpacing: 6, opacity: 0.85 }}>THE YEAR IN REVIEW</div>
-              <div style={{ display: 'flex', fontSize: 250, fontWeight: 800, letterSpacing: -14, lineHeight: 0.9, marginTop: 6 }}>{bundel.year ?? ''}</div>
+              <div style={{ display: 'flex', fontSize: 250, fontWeight: 800, letterSpacing: -7, lineHeight: 0.9, marginTop: 6 }}>{bundel.year ?? ''}</div>
               <div style={{ display: 'flex', fontSize: 42, fontWeight: 700, marginTop: 20 }}>{clip(bundel.title, 28)}</div>
               <div style={{ display: 'flex', fontSize: 28, opacity: 0.85, marginTop: 8 }}>@{bundel.user.username}</div>
             </div>
@@ -197,7 +197,7 @@ export async function GET(
                 <span style={{ fontSize: 34, marginRight: 12 }}>{emoji}</span>
                 {clip(`@${bundel.user.username} · ${bundel.title}`, 52)}
               </div>
-              <div style={{ display: 'flex', fontSize: focus.title.length > 40 ? 60 : 72, fontWeight: 800, color: '#15161c', letterSpacing: '-0.03em', lineHeight: 1.05, marginTop: 28 }}>
+              <div style={{ display: 'flex', fontSize: focus.title.length > 40 ? 60 : 72, fontWeight: 800, color: '#15161c', letterSpacing: '-0.015em', lineHeight: 1.05, marginTop: 28 }}>
                 {clip(focus.title, 70)}
               </div>
               <div style={{ display: 'flex', fontSize: 30, color: colors.ink, fontWeight: 600, marginTop: 18 }}>{domainOf(focus.url)}</div>
@@ -229,7 +229,7 @@ export async function GET(
               {emoji}
             </div>
             <div style={{ display: 'flex', fontSize: 28, fontWeight: 600, opacity: 0.9, marginTop: 32 }}>{kicker}</div>
-            <div style={{ display: 'flex', fontSize: headline.length > 32 ? 54 : 66, fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.04, marginTop: 8, textShadow: '0 2px 20px rgba(0,0,0,0.25)' }}>
+            <div style={{ display: 'flex', fontSize: headline.length > 32 ? 54 : 66, fontWeight: 800, letterSpacing: '-0.015em', lineHeight: 1.04, marginTop: 8, textShadow: '0 2px 20px rgba(0,0,0,0.25)' }}>
               {clip(headline, 64)}
             </div>
             {ask ? (

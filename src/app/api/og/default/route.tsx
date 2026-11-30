@@ -20,7 +20,7 @@ export async function GET() {
       >
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
           <MarkImage height={170} base={base} top={top} />
-          <div style={{ display: "flex", marginTop: 36, fontSize: 92, fontWeight: 800, letterSpacing: "-0.04em", color: base }}>Bundel</div>
+          <div style={{ display: "flex", marginTop: 36, fontSize: 92, fontWeight: 800, letterSpacing: "-0.02em", color: base }}>Bundel</div>
           <div style={{ display: "flex", marginTop: 6, fontSize: 38, color: top }}>All your links, one page.</div>
         </div>
       </div>

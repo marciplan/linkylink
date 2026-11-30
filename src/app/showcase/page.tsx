@@ -59,7 +59,7 @@ export default function ShowcasePage() {
       <SiteHeader />
       <main className="flex-1">
         <section className="px-5 pb-6 pt-12 text-center md:px-8 md:pt-20">
-          <h1 className="animate-rise mx-auto max-w-[14ch] text-[clamp(2.5rem,1rem+5.2vw,5.2rem)] font-bold leading-[1.06] tracking-[-0.05em] text-balance">
+          <h1 className="animate-rise mx-auto max-w-[14ch] text-[clamp(2.5rem,1rem+5.2vw,5.2rem)] font-bold leading-[1.06] tracking-[-0.025em] text-balance">
             See what people Bundel.
           </h1>
           <p className="animate-rise mx-auto mt-6 max-w-xl text-[clamp(1.05rem,0.95rem+0.4vw,1.25rem)] leading-relaxed text-ink-2 text-pretty [animation-delay:80ms]">
@@ -79,7 +79,7 @@ export default function ShowcasePage() {
           return (
             <section key={g.name} id={g.name.toLowerCase().replace(/\s+/g, "-")} className="mx-auto max-w-6xl scroll-mt-24 px-5 pt-16 md:px-8">
               <div className="flex flex-wrap items-end justify-between gap-2">
-                <h2 className="text-[clamp(1.6rem,1.2rem+1.6vw,2.25rem)] font-bold tracking-[-0.03em]">{g.name}</h2>
+                <h2 className="text-[clamp(1.6rem,1.2rem+1.6vw,2.25rem)] font-bold tracking-[-0.015em]">{g.name}</h2>
                 <p className="text-[15px] text-ink-3">{g.line}</p>
               </div>
               <InView threshold={0.15}>
@@ -94,7 +94,7 @@ export default function ShowcasePage() {
         })}
 
         <section className="mx-auto max-w-6xl px-5 pb-24 pt-20 text-center md:px-8">
-          <h2 className="text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold tracking-[-0.03em]">Your turn.</h2>
+          <h2 className="text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold tracking-[-0.015em]">Your turn.</h2>
           <p className="mx-auto mt-3 max-w-md text-[17px] text-ink-2">Free, takes about a minute, and your friends never need an account.</p>
           <Link href="/register" className={buttonStyles({ size: "md", className: "mt-8 h-14 px-7 text-base" })}>
             Make a Bundel
