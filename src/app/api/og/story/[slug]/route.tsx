@@ -47,7 +47,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
 
   return new ImageResponse(
     (
-      <div style={{ display: "flex", flexDirection: "column", width: "100%", height: "100%", backgroundImage: background, color: "white", fontFamily: "Inter", padding: "120px 84px 110px" }}>
+      <div style={{ display: "flex", flexDirection: "column", width: "100%", height: "100%", backgroundImage: background, color: "white", fontFamily: "Allo", padding: "120px 84px 110px" }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: 34, fontWeight: 600, letterSpacing: 8, opacity: 0.85 }}>
           <span>{label}</span>
           <span>{review.title.trim().toUpperCase() === label ? "" : clip(review.title, 22).toUpperCase()}</span>

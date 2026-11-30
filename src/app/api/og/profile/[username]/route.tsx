@@ -29,7 +29,7 @@ export async function GET(_request: Request, ctx: { params: Promise<{ username: 
 
   return new ImageResponse(
     (
-      <div style={{ display: "flex", width: "100%", height: "100%", padding: "72px 72px 100px", background: "radial-gradient(circle at 20% 20%, #ffffff 0%, #eef0f4 75%)", fontFamily: "Inter", position: "relative" }}>
+      <div style={{ display: "flex", width: "100%", height: "100%", padding: "72px 72px 100px", background: "radial-gradient(circle at 20% 20%, #ffffff 0%, #eef0f4 75%)", fontFamily: "Allo", position: "relative" }}>
         <div style={{ display: "flex", flexDirection: "column", width: bundels.length ? 560 : 1056, justifyContent: "center" }}>
           <div style={{ display: "flex", fontSize: name.length > 18 ? 64 : 78, fontWeight: 800, letterSpacing: "-0.035em", lineHeight: 1.04, color: base }}>{clip(name, 32)}</div>
           {user && <div style={{ display: "flex", fontSize: 32, color: top, marginTop: 12 }}>@{user.username}</div>}
