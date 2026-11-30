@@ -77,7 +77,7 @@ async function fallbackImage() {
   const { background, mark } = palette(BRAND_TONE)
   return new ImageResponse(
     (
-      <div style={{ height: '100%', width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundImage: background, fontFamily: 'Inter' }}>
+      <div style={{ height: '100%', width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundImage: background, fontFamily: 'Allo' }}>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', color: 'white' }}>
           <div style={{ display: 'flex', marginBottom: 28 }}>
             <MarkImage height={150} base={mark.base} top={mark.top} />
@@ -159,7 +159,7 @@ export async function GET(
     if (bundel.type === 'YEAR_REVIEW') {
       return new ImageResponse(
         (
-          <div style={{ display: 'flex', width: '100%', height: '100%', backgroundImage: colors.background, position: 'relative', padding: '64px 64px 100px', fontFamily: 'Inter' }}>
+          <div style={{ display: 'flex', width: '100%', height: '100%', backgroundImage: colors.background, position: 'relative', padding: '64px 64px 100px', fontFamily: 'Allo' }}>
             <div style={{ position: 'absolute', inset: 0, backgroundImage: 'linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,0.38) 100%)', display: 'flex' }} />
             <div style={{ display: 'flex', flexDirection: 'column', width: 600, color: 'white', position: 'relative', justifyContent: 'center' }}>
               <div style={{ display: 'flex', fontSize: 26, fontWeight: 600, letterSpacing: 6, opacity: 0.85 }}>THE YEAR IN REVIEW</div>
@@ -191,7 +191,7 @@ export async function GET(
     if (focus) {
       return new ImageResponse(
         (
-          <div style={{ display: 'flex', width: '100%', height: '100%', backgroundImage: colors.background, padding: 56, position: 'relative', fontFamily: 'Inter' }}>
+          <div style={{ display: 'flex', width: '100%', height: '100%', backgroundImage: colors.background, padding: 56, position: 'relative', fontFamily: 'Allo' }}>
             <div style={{ display: 'flex', flexDirection: 'column', width: '100%', background: 'white', borderRadius: 40, padding: '52px 60px', boxShadow: '0 24px 60px rgba(0,0,0,0.25)' }}>
               <div style={{ display: 'flex', alignItems: 'center', fontSize: 26, color: '#6b6f80' }}>
                 <span style={{ fontSize: 34, marginRight: 12 }}>{emoji}</span>
@@ -220,7 +220,7 @@ export async function GET(
 
     return new ImageResponse(
       (
-        <div style={{ display: 'flex', width: '100%', height: '100%', backgroundImage: colors.background, position: 'relative', padding: '64px 64px 100px', fontFamily: 'Inter' }}>
+        <div style={{ display: 'flex', width: '100%', height: '100%', backgroundImage: colors.background, position: 'relative', padding: '64px 64px 100px', fontFamily: 'Allo' }}>
           <div style={{ position: 'absolute', inset: 0, backgroundImage: 'linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.28) 100%)', display: 'flex' }} />
 
           {/* Left: who and what */}

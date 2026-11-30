@@ -14,7 +14,7 @@ export async function GET() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          fontFamily: "Inter",
+          fontFamily: "Allo",
           background: "radial-gradient(circle at 50% 38%, #ffffff 0%, #f1f2f5 70%)",
         }}
       >

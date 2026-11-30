@@ -1,13 +1,26 @@
 import type { Metadata, Viewport } from "next"
 import Script from "next/script"
+import localFont from "next/font/local"
 import { Inter } from "next/font/google"
 import "./globals.css"
 import { Providers } from "@/components/providers"
 import { SITE, shareMetadata } from "@/lib/seo"
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
+// Allo (SIL OFL 1.1, github.com/joshpuckett/allo): variable weight, roundness fixed at 50.
+const allo = localFont({
+  src: "./fonts/AlloVariableFriendly.woff2",
+  variable: "--font-allo",
+  weight: "100 900",
+  display: "swap",
+  // No generated Arial fallback: it covers Cyrillic and Greek and would shadow Inter below.
+  adjustFontFallback: false,
+})
+
+// Allo has no Cyrillic or Greek: Inter fills those in (only fetched when such text is on the page).
+const interFallback = Inter({
+  variable: "--font-inter-fallback",
+  subsets: ["cyrillic", "greek"],
+  preload: false,
 })
 
 const rootShare = shareMetadata({ title: "Bundel: all your links, one page", description: SITE.description, path: "/", imageAlt: "Bundel: all your links, one page" })
@@ -59,7 +72,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className={`${inter.variable} font-sans antialiased`}>
+      <body className={`${allo.variable} ${interFallback.variable} font-sans antialiased`}>
         <Providers>
           {children}
         </Providers>
