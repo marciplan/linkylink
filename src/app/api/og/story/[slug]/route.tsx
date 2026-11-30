@@ -60,7 +60,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
           <div style={{ display: "flex", fontSize: 40, fontWeight: 600, letterSpacing: 7, opacity: 0.8, marginTop: 56 }}>
             {categoryLabel(category).toUpperCase()}
           </div>
-          <div style={{ display: "flex", fontSize: category.name.length > 12 ? 124 : 160, fontWeight: 800, letterSpacing: -5, lineHeight: 1, marginTop: 10 }}>
+          <div style={{ display: "flex", fontSize: category.name.length > 12 ? 124 : 160, fontWeight: 800, letterSpacing: -2.5, lineHeight: 1, marginTop: 10 }}>
             {clip(category.name, 18)}
           </div>
         </div>
@@ -70,7 +70,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
             <div style={{ display: "flex", alignItems: "center", background: "rgba(255,255,255,0.16)", borderRadius: 56, padding: "44px 48px", marginBottom: 24 }}>
               <div style={{ display: "flex", fontSize: 108, marginRight: 40 }}>{medals[0]}</div>
               <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
-                <div style={{ display: "flex", fontSize: first.title.length > 22 ? 62 : 76, fontWeight: 800, letterSpacing: -2, lineHeight: 1.05 }}>{clip(first.title, 38)}</div>
+                <div style={{ display: "flex", fontSize: first.title.length > 22 ? 62 : 76, fontWeight: 800, letterSpacing: -1, lineHeight: 1.05 }}>{clip(first.title, 38)}</div>
                 <div style={{ display: "flex", fontSize: 34, opacity: 0.75, marginTop: 10 }}>{domainOf(first.url)}</div>
               </div>
             </div>
@@ -80,7 +80,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
               <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 76, fontSize: medals[item.rank - 1] ? 60 : 44, fontWeight: 700, opacity: medals[item.rank - 1] ? 1 : 0.7, marginRight: 28 }}>
                 {medals[item.rank - 1] ?? item.rank}
               </div>
-              <div style={{ display: "flex", fontSize: 50, fontWeight: 600, letterSpacing: -1 }}>{clip(item.title, 30)}</div>
+              <div style={{ display: "flex", fontSize: 50, fontWeight: 600, letterSpacing: -0.5 }}>{clip(item.title, 30)}</div>
             </div>
           ))}
         </div>

@@ -37,7 +37,7 @@ function Section({ id, children }: { id: string; children: React.ReactNode }) {
   const tone = emojiTone(s.emoji)
   return (
     <section id={id} className="scroll-mt-24 border-t border-line/70 py-12 first:border-t-0 first:pt-0">
-      <h2 className="flex items-center gap-3 text-[clamp(1.5rem,1.2rem+1.2vw,2rem)] font-bold tracking-[-0.03em]">
+      <h2 className="flex items-center gap-3 text-[clamp(1.5rem,1.2rem+1.2vw,2rem)] font-bold tracking-[-0.015em]">
         <span className="tone-hero tone-icon grain grid h-11 w-11 shrink-0 place-items-center rounded-[28%] shadow-[0_12px_24px_-12px_rgb(0_0_0/0.45)]" {...toneProps(tone)}>
           <FluentEmoji emoji={s.emoji} size={24} />
         </span>
@@ -99,7 +99,7 @@ export default function DocsPage() {
       <SiteHeader />
       <main className="flex-1">
         <header className="px-5 pb-10 pt-12 text-center md:px-8 md:pt-16">
-          <h1 className="mx-auto max-w-[14ch] text-[clamp(2.4rem,1rem+4.6vw,4.4rem)] font-bold leading-[1.05] tracking-[-0.05em] text-balance">How to use Bundel</h1>
+          <h1 className="mx-auto max-w-[14ch] text-[clamp(2.4rem,1rem+4.6vw,4.4rem)] font-bold leading-[1.05] tracking-[-0.025em] text-balance">How to use Bundel</h1>
           <p className="mx-auto mt-5 max-w-xl text-[clamp(1.05rem,0.95rem+0.4vw,1.2rem)] leading-relaxed text-ink-2 text-pretty">{DESCRIPTION}</p>
         </header>
 

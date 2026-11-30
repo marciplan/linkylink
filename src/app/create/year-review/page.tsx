@@ -55,7 +55,7 @@ export default function CreateYearReviewPage() {
             <button type="button" aria-label="Previous year" onClick={() => setYear((y) => Math.max(2000, y - 1))} className="pressable grid h-11 w-11 place-items-center rounded-full bg-white/20 ring-1 ring-white/30">
               <ChevronLeft className="h-5 w-5" />
             </button>
-            <p className="font-black leading-none tracking-[-0.06em] tabular-nums [text-shadow:0_6px_30px_rgb(0_0_0/0.25)]" style={{ fontSize: "clamp(3.75rem, 19vw, 6rem)" }} aria-live="polite">
+            <p className="font-black leading-none tracking-[-0.03em] tabular-nums [text-shadow:0_6px_30px_rgb(0_0_0/0.25)]" style={{ fontSize: "clamp(3.75rem, 19vw, 6rem)" }} aria-live="polite">
               {year}
             </p>
             <button type="button" aria-label="Next year" onClick={() => setYear((y) => Math.min(thisYear + 1, y + 1))} className="pressable grid h-11 w-11 place-items-center rounded-full bg-white/20 ring-1 ring-white/30">

@@ -77,7 +77,7 @@ export default async function MomentPage({ params }: PageProps) {
       <main className="flex-1">
         {/* Hero */}
         <section className="px-5 pb-12 pt-12 text-center md:px-8 md:pt-20">
-          <h1 className="animate-rise mx-auto max-w-[16ch] text-[clamp(2.5rem,1rem+5.2vw,5.2rem)] font-bold leading-[1.06] tracking-[-0.05em] text-balance">
+          <h1 className="animate-rise mx-auto max-w-[16ch] text-[clamp(2.5rem,1rem+5.2vw,5.2rem)] font-bold leading-[1.06] tracking-[-0.025em] text-balance">
             {moment.headline[0]} <HeadTile emoji={moment.emoji} /> {moment.headline[1]}
           </h1>
           <p className="animate-rise mx-auto mt-6 max-w-xl text-[clamp(1.05rem,0.95rem+0.4vw,1.25rem)] leading-relaxed text-ink-2 text-pretty [animation-delay:80ms]">{moment.description}</p>
@@ -157,7 +157,7 @@ export default async function MomentPage({ params }: PageProps) {
 
         {/* Why */}
         <section className="mx-auto max-w-6xl px-5 pb-20 md:px-8">
-          <h2 className="text-center text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold tracking-[-0.03em]">Why a Bundel</h2>
+          <h2 className="text-center text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold tracking-[-0.015em]">Why a Bundel</h2>
           <InView>
             <ul className="mt-10 grid gap-4 md:grid-cols-3">
               {moment.points.map((point, i) => {
@@ -177,7 +177,7 @@ export default async function MomentPage({ params }: PageProps) {
 
         {/* More */}
         <section className="mx-auto max-w-6xl px-5 pb-24 md:px-8">
-          <h2 className="text-center text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold tracking-[-0.03em]">More moments</h2>
+          <h2 className="text-center text-[clamp(1.75rem,1.2rem+2vw,2.5rem)] font-bold tracking-[-0.015em]">More moments</h2>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {others.map((m) => {
               const t = emojiTone(m.emoji)

@@ -32,7 +32,7 @@ export function YearHero({ tone, year, headerImage, title, subtitle, meta }: Yea
         <p className="animate-rise text-[13px] font-semibold uppercase tracking-[0.22em] text-white/80">The year in review</p>
         <p
           aria-hidden={!year}
-          className="animate-rise font-black leading-[0.82] tracking-[-0.06em] [animation-delay:60ms] [text-shadow:0_6px_40px_rgb(0_0_0/0.28)] lg:!text-[9rem]"
+          className="animate-rise font-black leading-[0.82] tracking-[-0.03em] [animation-delay:60ms] [text-shadow:0_6px_40px_rgb(0_0_0/0.28)] lg:!text-[9rem]"
           style={{ fontSize: "clamp(6.5rem, 34vw, 11rem)" }}
         >
           {year ?? "—"}

@@ -25,7 +25,7 @@ export function Hero() {
     <section className="relative px-5 pb-10 pt-10 text-center md:px-8 md:pt-16">
       <RotatingHeadline
         sets={HEADLINE.map((set) => set.map(([emoji, word]) => ({ emoji, word, tone: emojiTone(emoji) })) as HeadlineSet)}
-        className="animate-rise relative mx-auto text-[clamp(2.2rem,0.6rem+6vw,5.6rem)] font-bold leading-[1.08] tracking-[-0.05em]"
+        className="animate-rise relative mx-auto text-[clamp(2.2rem,0.6rem+6vw,5.6rem)] font-bold leading-[1.08] tracking-[-0.025em]"
       />
       <p className="animate-rise mx-auto mt-7 max-w-xl text-[clamp(1.05rem,0.95rem+0.4vw,1.3rem)] leading-relaxed text-ink-2 text-pretty [animation-delay:80ms]">
         Collect links, decide with friends and let your AI hunt for deals. One beautiful page you can send anywhere.
